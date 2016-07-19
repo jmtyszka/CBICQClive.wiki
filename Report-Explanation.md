@@ -1,0 +1,1 @@
+CBICQAlive generates a concise HTML report containing a variety of image quality measurements, images and graphs.
