@@ -1,5 +1,5 @@
 Welcome to the CBICQAlive wiki!
 
-Installation
+[Installation](Installation)
 
 Explanation of Report Contents
